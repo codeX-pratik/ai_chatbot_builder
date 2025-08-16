@@ -1,0 +1,126 @@
+ChatBot Builder - Product Information Guide
+
+Welcome to ChatBot Builder, the revolutionary platform that transforms your documents into intelligent AI-powered chatbots in minutes!
+
+OVERVIEW
+ChatBot Builder is a cutting-edge application that allows users to upload documents (PDF, DOCX, DOC, TXT) and automatically create interactive chatbots that can answer questions about the document content. Our platform uses advanced AI technology including vector search and retrieval-augmented generation (RAG) to provide accurate, contextual responses.
+
+KEY FEATURES
+- Multi-format document support (PDF, Word, Text files)
+- Instant chatbot creation from uploaded documents
+- AI-powered question answering using advanced language models
+- Embeddable chatbot widgets for websites
+- Real-time streaming responses
+- User authentication and secure document management
+- Vector-based semantic search for accurate context retrieval
+- Customizable chatbot appearance and behavior
+
+TECHNICAL SPECIFICATIONS
+- Built with Next.js 15 and React 19
+- TypeScript for type safety
+- Supabase PostgreSQL database with pgvector extension
+- Clerk authentication system
+- OpenAI GPT models or local Ollama support
+- TailwindCSS for responsive design
+- Vercel-ready deployment
+
+HOW IT WORKS
+1. Upload Your Document: Simply drag and drop or select your document file
+2. Automatic Processing: Our AI extracts and analyzes the text content
+3. Vector Embedding: Content is converted into searchable vector embeddings
+4. Chatbot Creation: An intelligent chatbot is automatically generated
+5. Embed Anywhere: Get an iframe code to embed your chatbot on any website
+6. Start Chatting: Users can ask questions and get instant, accurate answers
+
+SUPPORTED FILE FORMATS
+- PDF files (.pdf) - Including scanned documents with OCR capability
+- Microsoft Word documents (.docx, .doc)
+- Plain text files (.txt)
+- Maximum file size: 20MB per document
+
+PRICING PLANS
+Starter Plan (Free):
+- Up to 3 chatbots
+- 100 messages per month
+- Basic customization
+- Community support
+
+Professional Plan ($19/month):
+- Unlimited chatbots
+- 10,000 messages per month
+- Advanced customization
+- Priority support
+- Analytics dashboard
+
+Enterprise Plan ($99/month):
+- Everything in Professional
+- Unlimited messages
+- White-label options
+- API access
+- Dedicated support
+- Custom integrations
+
+USE CASES
+Education: Create study assistants from textbooks and course materials
+Business: Transform product manuals into interactive help systems
+Customer Support: Build FAQ chatbots from documentation
+Research: Make research papers and reports easily searchable
+Legal: Create accessible legal document assistants
+Healthcare: Transform medical guidelines into query-able resources
+
+GETTING STARTED
+1. Sign up for a free account at our website
+2. Complete the quick onboarding process
+3. Upload your first document
+4. Test your chatbot with sample questions
+5. Customize the appearance and behavior
+6. Embed on your website or share the link
+
+SECURITY & PRIVACY
+- All documents are encrypted at rest and in transit
+- User data is protected with industry-standard security measures
+- GDPR and CCPA compliant
+- Optional data deletion and export features
+- Secure authentication with Clerk
+- Row-level security in database
+
+INTEGRATION OPTIONS
+- Embed via iframe on any website
+- REST API for custom integrations
+- Webhook support for real-time notifications
+- Single sign-on (SSO) support
+- Custom domain options for Enterprise users
+
+SUPPORT & RESOURCES
+- Comprehensive documentation and tutorials
+- Video guides and walkthroughs
+- Community forum for user discussions
+- Email support for paid plans
+- Live chat support for Enterprise customers
+- Regular webinars and training sessions
+
+FREQUENTLY ASKED QUESTIONS
+
+Q: How accurate are the chatbot responses?
+A: Our AI uses advanced retrieval-augmented generation (RAG) technology to provide highly accurate responses based on your document content. Accuracy typically exceeds 90% for well-structured documents.
+
+Q: Can I customize the chatbot's appearance?
+A: Yes! You can customize colors, fonts, welcome messages, and behavior to match your brand and requirements.
+
+Q: Is there a limit to document size?
+A: The current limit is 20MB per document. For larger documents, consider splitting them into smaller sections.
+
+Q: Can I use this for commercial purposes?
+A: Absolutely! Our Professional and Enterprise plans are designed for commercial use with appropriate licensing.
+
+Q: How long does it take to create a chatbot?
+A: Most chatbots are ready within 2-5 minutes after document upload, depending on document size and complexity.
+
+CONTACT INFORMATION
+Email: support@chatbotbuilder.com
+Phone: 1-800-CHATBOT
+Address: 123 AI Street, Tech Valley, CA 94000
+Website: https://chatbotbuilder.com
+Social Media: @ChatBotBuilder on Twitter, LinkedIn, and Facebook
+
+This document contains comprehensive information about ChatBot Builder. Feel free to ask any questions about our features, pricing, technical specifications, or how to get started!

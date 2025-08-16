@@ -1,0 +1,142 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Node modules and package managers
+node_modules/
+.pnp
+.pnp.*
+yarn.lock
+package-lock.json
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+
+# testing
+
+# Testing
+coverage/
+test-results/
+*.spec.ts
+*.test.ts
+*.spec.js
+*.test.js
+
+/coverage
+
+# Node modules and package managers
+node_modules/
+.pnp
+.pnp.*
+package-lock.json
+
+# Yarn v2+ and pnpm
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+
+# pnpm
+.pnpm-debug.log*
+
+!.yarn/versions
+.pnpm-debug.log*
+
+
+# Testing
+coverage/
+
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+
+# Next.js build output
+.next/
+out/
+build/
+
+# Miscellaneous
+.DS_Store
+
+# Miscellaneous
+.DS_Store
+*.pem
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.sublime-workspace
+*.sublime-project
+*.tmp
+*.bak
+*.swp
+*.swo
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+*.pem
+*.log
+
+# Environment files
+.env*
+.env.*
+
+npm-debug.log*
+yarn-debug.log*
+
+# Vercel
+.vercel/
+
+yarn-error.log*
+
+# Environment files
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+.env*
+
+
+# Clerk configuration (can include secrets)
+.clerk/
+
+# Vercel
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+
+# Local IDE/editor settings
+.vscode/
+.idea/
+.history/
+.cache/
+.npm/
+.eslintcache
+/.output/
+next-env.d.ts
+
+# Clerk configuration (can include secrets)
+.clerk/
+
+# Local IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
